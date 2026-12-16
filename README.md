@@ -8,6 +8,12 @@ pEMT state in bulk tumours. Both parts of the gene list are then tested against 
 bulk cohorts and against outcome under cetuximab in patients and patient-derived xenografts. The
 scripts in `src/` generate the baseline analysis. The figure and table numbers in the baseline workflow refer to the earlier study version.
 
+## Study results · V2.0
+
+The [result archive](study_results/Alkhatib_pEMT_HNSCC_results.zip) contains all 61 workbooks and 206 worksheets. Use the [workbook guide](study_results/README.txt) to locate analyses and the [checksums](study_results/SHA256SUMS) to verify the downloads. Supplementary Data 57b reports the paired spatial estimates used in the abstract and Figure 1.
+
+The authors’ original derived results are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [MIT licence](LICENSE) applies to the analysis code. Third-party materials remain subject to their source terms.
+
 ## Revised analyses
 
 Start with the [revision instructions](revision/README.txt) for the current figures and supplementary tables. The [original analysis commit](https://github.com/GehadYoussef/pemt-hnscc/tree/3900e9475d8514c93a9e262dbb0229d5b03190bf) remains available for reproducibility. Use the revised scripts together with that baseline. The older [Zenodo software release](https://doi.org/10.5281/zenodo.23065629) predates the external pEMT controls.

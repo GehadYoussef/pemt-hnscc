@@ -1,5 +1,11 @@
 # Changelog
 
+## V2.0
+
+- Added the 61 result workbooks, the worksheet guide and checksums in `study_results/`.
+- Included the revised spatial, malignant-cell, classifier, survival and tumour budding analyses, figure scripts and paired-contrast check from commit `5497faf`.
+- Identified the preprint and updated source links. The archived release separates derived results from the external reference inputs needed for a complete rerun.
+
 ## V1.1
 
 ### Classifier
