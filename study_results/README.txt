@@ -1,4 +1,4 @@
-Supporting data for “Reducing fibroblast influence on partial EMT scores in head and neck squamous cell carcinoma”
+Supporting data for “A 12-gene signature tracks partial EMT with less fibroblast influence in head and neck squamous cell carcinoma”
 
 Alkhatib et al. · 16 December 2026
 

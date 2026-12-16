@@ -1,6 +1,6 @@
 # pemt-hnscc
 
-This repository accompanies the [Alkhatib et al. preprint](https://doi.org/10.64898/2026.10.09.757840) and the revised study, *Reducing fibroblast influence on partial EMT scores in head and neck squamous cell carcinoma*.
+This repository accompanies the [Alkhatib et al. preprint](https://doi.org/10.64898/2026.10.09.757840) and the revised study, *A 12-gene signature tracks partial EMT with less fibroblast influence in head and neck squamous cell carcinoma*.
 
 The partial EMT (pEMT) gene list of Puram et al. (2017) is divided by the cell type that expresses
 each gene in single-cell data. A classifier trained on single-cell pseudobulks scores the malignant
@@ -12,7 +12,7 @@ scripts in `src/` generate the baseline analysis. The figure and table numbers i
 
 The [V2.0 release](https://github.com/GehadYoussef/pemt-hnscc/releases/tag/V2.0) brings the revised analysis code and results together. To cite this version, use the following Zenodo record.
 
-Alkhatib DZR, Lunetto S, Chakraborty P, Jolly MK, Philpott MP, Biddle A, Youssef G, Han N. *Reducing fibroblast influence on partial EMT scores in head and neck squamous cell carcinoma — Analysis code and supporting data*. V2.0. Zenodo. 2026. [10.5281/zenodo.25300320](https://doi.org/10.5281/zenodo.25300320)
+Alkhatib DZR, Lunetto S, Chakraborty P, Jolly MK, Philpott MP, Biddle A, Youssef G, Han N. *A 12-gene signature tracks partial EMT with less fibroblast influence in head and neck squamous cell carcinoma*. Analysis code and supporting data. V2.0. Zenodo. 2026. [10.5281/zenodo.25300320](https://doi.org/10.5281/zenodo.25300320)
 
 The [result archive](study_results/Alkhatib_pEMT_HNSCC_results.zip) contains all 61 workbooks and 206 worksheets. Use the [workbook guide](study_results/README.txt) to locate analyses and the [checksums](study_results/SHA256SUMS) to verify the downloads. Supplementary Data 57b reports the paired spatial estimates used in the abstract and Figure 1.
 
