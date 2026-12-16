@@ -10,6 +10,10 @@ scripts in `src/` generate the baseline analysis. The figure and table numbers i
 
 ## Study results · V2.0
 
+The [V2.0 release](https://github.com/GehadYoussef/pemt-hnscc/releases/tag/V2.0) brings the revised analysis code and results together. To cite this version, use the following Zenodo record.
+
+Alkhatib DZR, Lunetto S, Chakraborty P, Jolly MK, Philpott MP, Biddle A, Youssef G, Han N. *Reducing fibroblast influence on partial EMT scores in head and neck squamous cell carcinoma — Analysis code and supporting data*. V2.0. Zenodo. 2026. [10.5281/zenodo.25300320](https://doi.org/10.5281/zenodo.25300320)
+
 The [result archive](study_results/Alkhatib_pEMT_HNSCC_results.zip) contains all 61 workbooks and 206 worksheets. Use the [workbook guide](study_results/README.txt) to locate analyses and the [checksums](study_results/SHA256SUMS) to verify the downloads. Supplementary Data 57b reports the paired spatial estimates used in the abstract and Figure 1.
 
 The authors’ original derived results are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [MIT licence](LICENSE) applies to the analysis code. Third-party materials remain subject to their source terms.
