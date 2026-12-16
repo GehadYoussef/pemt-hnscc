@@ -14,6 +14,10 @@ The [result archive](study_results/Alkhatib_pEMT_HNSCC_results.zip) contains all
 
 The authors’ original derived results are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [MIT licence](LICENSE) applies to the analysis code. Third-party materials remain subject to their source terms.
 
+### Reproducing the analysis from the archived release
+
+This release contains the analysis scripts, fixed inputs for the revised figures and all study result workbooks. For a full rerun, obtain the external reference files and source metadata described in [the data inventory](data/README.md) under their original terms. The [versioned analysis repository](https://github.com/GehadYoussef/pemt-hnscc/tree/5497faf665e083a0582015d2b87d1e33634658e4) documents the required project layout. The archive omits third-party reference collections and the original patient metadata. The paired spatial check below runs with the supplied files alone.
+
 ## Revised analyses
 
 Start with the [revision instructions](revision/README.txt) for the current figures and supplementary tables. The [original analysis commit](https://github.com/GehadYoussef/pemt-hnscc/tree/3900e9475d8514c93a9e262dbb0229d5b03190bf) remains available for reproducibility. Use the revised scripts together with that baseline. The older [Zenodo software release](https://doi.org/10.5281/zenodo.23065629) predates the external pEMT controls.

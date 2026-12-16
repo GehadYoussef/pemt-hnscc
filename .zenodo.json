@@ -1,0 +1,52 @@
+{
+  "title": "Reducing fibroblast influence on partial EMT scores in head and neck squamous cell carcinoma — Analysis code and supporting data",
+  "creators": [
+    {
+      "name": "Alkhatib, Dania Zuhier Ragheb"
+    },
+    {
+      "name": "Lunetto, Sophia"
+    },
+    {
+      "name": "Chakraborty, Priyanka"
+    },
+    {
+      "name": "Jolly, Mohit Kumar"
+    },
+    {
+      "name": "Philpott, Michael P."
+    },
+    {
+      "name": "Biddle, Adrian"
+    },
+    {
+      "name": "Youssef, Gehad",
+      "orcid": "0000-0002-9998-1384"
+    },
+    {
+      "name": "Han, Namshik",
+      "orcid": "0000-0002-7741-6384"
+    }
+  ],
+  "version": "V2.0",
+  "description": "<p>This release accompanies the study “Reducing fibroblast influence on partial EMT scores in head and neck squamous cell carcinoma”. It combines the revised analysis code with the complete set of derived results. The study compares a 12-gene malignant core with the full partial epithelial-to-mesenchymal transition signature in head and neck squamous cell carcinoma.</p><p>The study_results directory contains Alkhatib_pEMT_HNSCC_results.zip with all 61 Excel workbooks (206 worksheets), a workbook guide and SHA-256 checksums. Supplementary Data 57b reports the primary paired contrasts. Supplementary Data 20 and 54 report survival and sensitivity analyses. The revision directory contains the scripts and supporting files for the current analyses and figures.</p><p>The authors’ original results are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). The analysis code is licensed under the MIT licence. Third-party materials retain their original terms. The release excludes raw study data, linked clinical records, licensed drug catalogues and histology images. See the source inventory for access instructions.</p>",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "head and neck squamous cell carcinoma",
+    "partial epithelial-to-mesenchymal transition",
+    "fibroblasts",
+    "spatial transcriptomics",
+    "gene expression",
+    "cetuximab"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.10.09.757840",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
