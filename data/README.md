@@ -84,7 +84,7 @@ data/raw/external_cohorts/GPL10558.annot.gz
 
 RNA-seq is downloaded from the GDC by `src/04_tcga_projection/00_prepare_cptac_rnaseq.py` into
 `data/raw/cptac_rnaseq/`. Proteome and phosphoproteome from LinkedOmics
-(http://www.linkedomics.org, CPTAC-HNSCC):
+(https://www.linkedomics.org/data_download/CPTAC-HNSCC/):
 
 ```text
 data/raw/cptac_proteome/HS_CPTAC_HNSCC_Proteomics_TMT_Gene_level_Tumor.cct
@@ -104,7 +104,7 @@ data/raw/pdx/gencode.v38.metadata.HGNC.gz
 
 ### Cell lines
 
-DepMap 24Q4 (https://depmap.org/portal/download):
+[DepMap 24Q4 Public](https://doi.org/10.25452/figshare.plus.27993248.v1)
 
 ```text
 data/raw/depmap/expression/OmicsExpressionProteinCodingGenesTPMLogp1.csv
@@ -112,7 +112,7 @@ data/raw/depmap/model_metadata/Model.csv
 data/raw/depmap/crispr/CRISPRGeneEffect.csv
 ```
 
-PRISM Repurposing secondary screen (DepMap portal) and the supplementary tables of Corsello et al.,
+[PRISM Repurposing 19Q4 secondary screen](https://doi.org/10.6084/m9.figshare.9393293.v4) and the supplementary tables of Corsello et al.,
 Nat Cancer 2020:
 
 ```text
@@ -123,7 +123,7 @@ data/raw/prism_broad/secondary_screen/secondary-screen-replicate-collapsed-treat
 data/raw/prism_broad/compound_metadata/Corsello_supplemental_tables.xlsx
 ```
 
-GDSC1 fitted dose response, release 8.5 (https://www.cancerrxgene.org/downloads):
+GDSC1 fitted dose response, release 8.5 ([Sanger archive](https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC1_fitted_dose_response_27Oct23.xlsx))
 
 ```text
 data/raw/gdsc/GDSC1_fitted_dose_response_27Oct23.xlsx
@@ -151,7 +151,7 @@ data/raw/networks/ReactomePathways.gmt
 ```
 
 STRING v11.0 (https://string-db.org), COMPARTMENTS (https://compartments.jensenlab.org), STITCH 5
-(http://stitch.embl.de) and Reactome (https://reactome.org).
+(https://stitch-db.org/) and Reactome (https://reactome.org).
 
 ### Downloaded on first use by `src/13_revision/`
 

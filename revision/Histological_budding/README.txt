@@ -1,0 +1,14 @@
+Histological tumour budding in HNSCC (Additional file 3)
+
+Primary cohort: Ourailidis et al., Genome Medicine 18, 43 (2026), https://doi.org/10.1186/s13073-026-01612-2, GEO GSE300414. Use the human GPL21697 series matrix, the series RAW.tar of GeoMx DCCs and the Human WTA PKC in one directory. The DCC archive includes four non-tissue controls. The study supplement (13073_2026_1612_MOESM1_ESM.pdf) contains the published TCGA patient IDs and bud counts in Table S2. The published pathology assessments were used. Slides were not rescored.
+
+Python packages: numpy, scipy, pandas, pypdf, openpyxl. The --inputs directory must contain reference_sets.tsv and basal_centroids.tsv (identical to the files in Held_out_malignant_cells). --tcga_scores points to the study's TCGA-HNSC_arm_scores.tsv. --tcga_expression points to tcga_star_tpm_log2_for_projection.tsv, with gene symbols as rows and primary sample barcodes as columns. The program also recomputes the fixed core from the TCGA expression matrix and checks it against the scores in TCGA-HNSC_arm_scores.tsv. Genome-wide bulk expression is needed to calculate the Basal centroid. Use the locally generated workbook for plotting. The public version of Supplementary Data 59 gives summaries. To reproduce the head-to-head panels in the final Figure 7, continue with Budding_head_to_head/README.txt. The plot below shows the core alone. Use a separate output name for it.
+
+python validate_budding.py --geo PATH_TO_GSE300414 --supplement PATH_TO_STUDY_SUPPLEMENT_PDF --tcga_scores PATH_TO_TCGA_ARM_SCORES --tcga_expression PATH_TO_TCGA_EXPRESSION --inputs PATH_TO_REFERENCE_FILES --output Supplementary_Data_59.xlsx
+
+Export Paired_patients and TCGA_pathology as tab-separated files with headers. Then run:
+Rscript plot_budding.R paired.tsv tcga.tsv core_budding.png
+
+The GEO label "buds" means tumour buds, "budding" means non-budding tumour bulk from the same budding case, and "non_budding" means a separate non-budding cancer. A block number may be shared by two different patients. Patient keys distinguish the budding and non-budding cases. Only the first two region classes enter the paired test. The TCGA analysis links primary RNA and diagnostic-slide pathology by patient, without spatial co-registration.
+
+The workbook contains one row per tissue segment in Segment_audit and per patient in the paired and TCGA sheets. QC_summary reports the reconstruction from the public DCCs. Our thresholds retained 234 segments and 7,638 genes, compared with 239 segments and 7,795 genes in the source publication. The primary analysis had 23 patient pairs. The technical-QC-only sensitivity includes the 24th patient. All 12 core genes passed the global detection filter. Paired differences are in mean gene-z-score units. TCGA effects are correlations. All sensitivity analyses are descriptive.

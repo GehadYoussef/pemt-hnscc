@@ -1,0 +1,41 @@
+gene	class	rho
+ITGB4	Hemidesmosome / laminin-332	0.664
+ITGA6	Hemidesmosome / laminin-332	0.636
+COL17A1	Hemidesmosome / laminin-332	0.701
+LAMA3	Hemidesmosome / laminin-332	0.663
+LAMB3	Hemidesmosome / laminin-332	0.573
+LAMC2	Hemidesmosome / laminin-332	0.633
+ITGA3	Hemidesmosome / laminin-332	0.734
+PLEC	Hemidesmosome / laminin-332	0.526
+EGFR	EGFR ligands and receptor	0.412
+AREG	EGFR ligands and receptor	0.571
+EREG	EGFR ligands and receptor	0.397
+TGFA	EGFR ligands and receptor	0.476
+HBEGF	EGFR ligands and receptor	0.199
+NRG1	EGFR ligands and receptor	0.524
+BTC	EGFR ligands and receptor	-0.144
+EPGN	EGFR ligands and receptor	0.301
+KRT5	Basal keratinocyte	0.488
+KRT6A	Basal keratinocyte	0.398
+KRT14	Basal keratinocyte	0.53
+KRT17	Basal keratinocyte	0.358
+TP63	Basal keratinocyte	0.255
+SFN	Basal keratinocyte	0.455
+CDH3	Basal keratinocyte	0.632
+GJB2	Basal keratinocyte	0.374
+VIM	Classical mesenchymal EMT	0.022
+CDH2	Classical mesenchymal EMT	0.053
+ZEB1	Classical mesenchymal EMT	-0.106
+ZEB2	Classical mesenchymal EMT	-0.081
+TWIST1	Classical mesenchymal EMT	0.064
+SNAI1	Classical mesenchymal EMT	0.051
+SNAI2	Classical mesenchymal EMT	0.527
+FN1	Classical mesenchymal EMT	0.11
+COL1A1	Fibroblast / ECM stroma	0.034
+COL1A2	Fibroblast / ECM stroma	-0.001
+COL3A1	Fibroblast / ECM stroma	-0.007
+FAP	Fibroblast / ECM stroma	0.223
+PDGFRB	Fibroblast / ECM stroma	0.016
+THY1	Fibroblast / ECM stroma	-0.144
+POSTN	Fibroblast / ECM stroma	-0.018
+DCN	Fibroblast / ECM stroma	-0.146

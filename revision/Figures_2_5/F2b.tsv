@@ -1,0 +1,8 @@
+dataset	role	malignant	stromal
+HNSC_GSE103322	training	2484	1465
+OSCC_GSE172577	primary validation	7914	0
+LSCC_GSE150321	training	6172	451
+NPC_GSE150430	related validation	4586	0
+NPC_GSE162025	related validation	2860	0
+THCA_GSE148673_outgroup	outgroup	7667	683
+GSE181919	partition replication	5113	1981

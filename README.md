@@ -1,13 +1,25 @@
 # pemt-hnscc
 
-Analysis code for the article "Malignant and stromal partial EMT programmes and cetuximab outcome in
-head and neck cancer" (Alkhatib et al., npj Precision Oncology).
+This repository accompanies the [Alkhatib et al. preprint](https://doi.org/10.64898/2026.10.09.757840) and the revised study, *Reducing fibroblast influence on partial EMT scores in head and neck squamous cell carcinoma*.
 
 The partial EMT (pEMT) gene list of Puram et al. (2017) is divided by the cell type that expresses
 each gene in single-cell data. A classifier trained on single-cell pseudobulks scores the malignant
 pEMT state in bulk tumours. Both parts of the gene list are then tested against survival in four
 bulk cohorts and against outcome under cetuximab in patients and patient-derived xenografts. The
-scripts in `src/` produce every figure and supplementary table of the article.
+scripts in `src/` generate the baseline analysis. The figure and table numbers in the baseline workflow refer to the earlier study version.
+
+## Revised analyses
+
+Start with the [revision instructions](revision/README.txt) for the current figures and supplementary tables. The [original analysis commit](https://github.com/GehadYoussef/pemt-hnscc/tree/3900e9475d8514c93a9e262dbb0229d5b03190bf) remains available for reproducibility. Use the revised scripts together with that baseline. The older [Zenodo software release](https://doi.org/10.5281/zenodo.23065629) predates the external pEMT controls.
+
+To verify the primary paired contrasts, install Python and NumPy, then run the following commands from the repository root.
+
+~~~sh
+cd revision
+python Survival_and_grouping/paired_summary.py
+~~~
+
+The script uses the included derived spatial coefficients. The full workflow also needs the source datasets listed in [the data inventory](data/README.md). No linked clinical records or licensed drug catalogues are distributed with the revision. Original derived result tables in the revision are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its original terms.
 
 ## Repository layout
 
@@ -40,7 +52,7 @@ run_all.sh, run_all.ps1   run every stage in order
 ```
 
 `results/` is created when the code runs. Figures are written to `results/figures/` under the
-names used in the article (for example `Figure_6.png` and `Supplementary_Figure_8.png`), and the
+names used in the baseline analysis (for example `Figure_6.png` and `Supplementary_Figure_8.png`), and the
 supplementary tables to `results/tables/Supplementary_Data_1.xlsx`.
 
 ## Installation
@@ -65,7 +77,7 @@ BiocManager::install(c("scran", "BiocParallel"))
 remotes::install_github("Danko-Lab/BayesPrism/BayesPrism")
 ```
 
-The results in the article were produced with R 4.4.2, BayesPrism 2.2.3 (GitHub commit 1905205),
+The baseline results were produced with R 4.4.2, BayesPrism 2.2.3 (GitHub commit 1905205),
 scran 1.32.0, BiocParallel 1.38.0, NMF 0.28, snowfall 1.84-6.3, gplots 3.3.0, data.table 1.16.4,
 Matrix 1.7-1, R.utils 2.13.0 and tidyestimate 1.1.1.
 
@@ -103,7 +115,7 @@ hours on about 20 cores (set the number with `--cores=N`, default 18). `run_all.
 run this stage only when `Rscript` and BayesPrism are installed, and otherwise print a message and skip
 it.
 
-## Figures and tables
+## Figures and tables in the baseline analysis
 
 | Item | Script |
 |---|---|
@@ -141,9 +153,7 @@ it.
 
 ## Citation
 
-Alkhatib DZR, Lunetto S, Chakraborty P, Jolly MK, Philpott M, Biddle A, Youssef G, Han N. Malignant
-and stromal partial EMT programmes and cetuximab outcome in head and neck cancer. npj Precision
-Oncology (in submission).
+Alkhatib DZR, Lunetto S, Chakraborty P, Jolly MK, Philpott MP, Biddle A, Youssef G, Han N. Malignant and stromal partial EMT programmes and cetuximab outcome in head and neck cancer. bioRxiv [preprint]. 2026. https://doi.org/10.64898/2026.10.09.757840
 
 ## Licence
 

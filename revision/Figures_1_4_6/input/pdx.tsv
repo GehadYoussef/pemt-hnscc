@@ -1,0 +1,9 @@
+cohort	score	n_responders	n_non_responders	AUC	AUC_low	AUC_up
+GSE84713	basal_score	17	9	0.7908	0.562	0.9624
+GSE84713	malignant_arm_core	17	9	0.7516	0.4848	0.9583
+GSE84713	pEMT_specificity	17	9	0.6667	0.4286	0.8667
+GSE84713	stromal_arm_core	17	9	0.6405	0.3472	0.8929
+GSE183881	basal_score	12	5	0.95	0.8	1
+GSE183881	malignant_arm_core	12	5	0.7333	0.3939	1
+GSE183881	pEMT_specificity	12	5	0.8333	0.5952	1
+GSE183881	stromal_arm_core	12	5	0.8333	0.5896	1
